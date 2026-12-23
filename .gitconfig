@@ -1,2 +1,6 @@
-user.name=Oscar Lundberg
-user.email=info@oscarlundberg.com
+[user]
+	name = Oscar Lundberg
+	email = info@oscarlundberg.com
+
+[url "git@github.com:"]
+	insteadOf = https://github.com/
