@@ -1,23 +1,10 @@
-syntax on
-set number
-
-
 
 call plug#begin()
-
 Plug 'junegunn/fzf.vim'
 Plug 'preservim/nerdtree'
-
+Plug 'prabirshrestha/vim-lsp'
+Plug 'mattn/vim-lsp-settings'
 call plug#end()
 
+set number
 
-let lspOpts = #{autoHighlightDiags: v:true}
-autocmd User LspSetup call LspOptionsSet(lspOpts)
-
-let lspServers = [#{
-	\	  name: 'clang',
-	\	  filetype: ['c', 'cpp'],
-	\	  path: '/usr/local/bin/clangd',
-	\	  args: ['--background-index']
-	\ }]
-autocmd User LspSetup call LspAddServer(lspServers)
