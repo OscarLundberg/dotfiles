@@ -11,4 +11,7 @@ Plug 'prabirshrestha/vim-lsp'
 Plug 'mattn/vim-lsp-settings'
 call plug#end()
 
+let NERDTreeShowHidden = 1
+let $FZF_DEFAULT_COMMAND = 'rg --files --hidden --glob "!.git"'
+
 set number
