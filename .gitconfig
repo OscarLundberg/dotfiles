@@ -2,5 +2,6 @@
 	name = Oscar Lundberg
 	email = info@oscarlundberg.com
 
-[url "git@github.com:"]
-	insteadOf = https://github.com/
+[url "git@github.com:OscarLundberg/"]
+	insteadOf = https://github.com/OscarLundberg/
+	insteadOf = https://github.com/oscarlundberg/
